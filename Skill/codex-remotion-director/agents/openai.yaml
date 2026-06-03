@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Remotion Director"
+  short_description: "Draft, build, revise, and render Remotion motion graphics."
+  default_prompt: "Use $codex-remotion-director to turn my script into versioned Remotion motion-graphics scenes."
